@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="description" content="A simple tech wiki covering Python, Java, and SQL">
+    <meta name="keywords" content="Tech Blog, Python, Java, SQL, Programming">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home page</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div>
+        <a href="index.html">Home</a> |
+        <a href="contact.html">Contact</a> |
+    </div>
+
+    <h1>My Tech Blog</h1>
+
+    <h2 id="Languages">Programming Topics</h2>
+
+    <ul id="languageList" class="Lists">
+        <li>Python</li>
+        <li>Java</li>
+        <li>SQL</li>
+    </ul>
+
+    <h3>Topics</h3>
+
+    <ol class="Lists">
+        <li>Functional programming</li>
+        <li>Object oriented programming</li>
+        <li>Data Science</li>
+        <li>Database design</li>
+        <li>Querying</li>
+        <li>Springboot</li>
+    </ol>
+
+    <h4>Technology Descriptions</h4>
+
+    <dl>
+        <dt>Python</dt>
+        <dd>A beginner-friendly programming language</dd>
+
+        <dt>Java</dt>
+        <dd>A powerful object-oriented language</dd>
+
+        <dt>SQL</dt>
+        <dd>A language for managing databases</dd>
+    </dl>
+
+    <h5>Python Logo</h5>
+
+    <img
+        src="https://www.python.org/static/community_logos/python-logo.png"
+        alt="Python programming language logo"
+        width="200">
+
+    <button id="buttonOne" type="button">Remove Colour Button</button>
+    <button id="buttonTwo" type="button">Green Button</button>
+    <button id="buttonThree" type="button">Blue Button</button>
+
+    <form onsubmit="return runForm()">
+
+        <label for="first_name">First Name:</label>
+        <input type="text" id="first_name">
+        <br>
+
+        <label for="last_name">Last Name:</label>
+        <input type="text" id="last_name">
+        <br>
+
+        <label for="email_address">Email Address</label>
+        <input type="text" id="email_address">
+        <br>
+
+        <input type="radio" id="age16_17" name="age" value="16-17">
+        <label for="age16_17">16-17</label>
+        <br>
+
+        <input type="radio" id="age18_20" name="age" value="18-20">
+        <label for="age18_20">18-20</label>
+        <br>
+
+        <input type="radio" id="age21_22" name="age" value="21-22">
+        <label for="age21_22">21-22</label>
+        <br>
+
+        <input type="radio" id="age23" name="age" value="23+">
+        <label for="age23">23+</label>
+        <br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <input onclick="hideUnhide()" type="checkbox" id="display" name="display_text" checked>
+    <label for="display">Hide Languages</label>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
