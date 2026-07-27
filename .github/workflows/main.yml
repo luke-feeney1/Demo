@@ -1,4 +1,4 @@
-name: Push Demo
+name: Dependency Demo
 
 on:
   push:
@@ -6,9 +6,22 @@ on:
       - main
 
 jobs:
-  hello:
+  build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Echo Message
-        run: echo "Code was pushed to main!"
+      - run: echo "Building project"
+
+  test:
+    runs-on: ubuntu-latest
+    needs: build
+
+    steps:
+      - run: echo "Running tests"
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: test
+
+    steps:
+      - run: echo "Deploying application"
